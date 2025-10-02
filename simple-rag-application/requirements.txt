@@ -1,0 +1,5 @@
+langchain-huggingface
+sentence-transformers
+langchain_community
+faiss-cpu
+python-dotenv
